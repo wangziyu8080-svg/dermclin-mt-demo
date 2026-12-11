@@ -1,0 +1,502 @@
+[
+  {
+    "id": "dmt-consultation-0ba537ddd5c1626a",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/324f7ccfc7f0a941dc9f0028271a4c2a.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期复诊，监测病情变化并调整治疗方案。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "0ba537ddd5c1626aa661da3361dbb727b9b10d0aacad05cdc2e2dcee6f2ef5a9"
+    }
+  },
+  {
+    "id": "dmt-consultation-af8cb503117d2b3c",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_0243064.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期进行皮肤检查，监测病变是否有变化，以排除恶变可能。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "af8cb503117d2b3cab9aa97eab1fe957dc206439815a04e52162feb369986be3"
+    }
+  },
+  {
+    "id": "dmt-consultation-7939166a41903535",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5521_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免过度日晒，并使用温和的保湿剂保持皮肤湿润。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "7939166a419035352f20202faa7a082317718134de1586c5f286b6a4a867b358"
+    }
+  },
+  {
+    "id": "dmt-consultation-f55a989494fe3224",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_6144631.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者（60岁男性，上肢色素性斑块伴毛细血管扩张），下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "请定期到皮肤科随访，注意观察病灶是否有颜色加深、直径增大或出血等变化。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "f55a989494fe3224a40b31a3fd9ffa8ef43763355354f2eb27fc1332d5aa09f8"
+    }
+  },
+  {
+    "id": "dmt-consultation-b4fdca22b8c87db3",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "Derm7pt",
+    "image": "case_images/Derm7pt/images/NML/Nml072.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期进行皮肤检查，密切监测周围皮肤是否有异常变化，因为黑色素瘤有复发风险。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "b4fdca22b8c87db30543414e0ae9d98f8805e3ae6644a95925f43ba23074e911"
+    }
+  },
+  {
+    "id": "dmt-consultation-2c15cbf83f3c0d88",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_9505168.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期复诊，密切观察病灶变化，因为该病变性质不明。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "2c15cbf83f3c0d8849928984a06b9e1f860556b1e7c19ee9c8e6497c7f360bf7"
+    }
+  },
+  {
+    "id": "dmt-consultation-c1d12c11df6b98cc",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_3631_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期随访，监测皮肤变化，并注意避免过度日晒。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "c1d12c11df6b98cc420e3971b9189e1f93c2a2844c7b72538c0175bb22d767ff"
+    }
+  },
+  {
+    "id": "dmt-consultation-1c7586a7918dbaf7",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5077.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免接触传染源，并保持患处清洁干燥以防止继发感染。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "1c7586a7918dbaf7bc449c58606bbd323a439401bd0e811b5c57a2f2f4324def"
+    }
+  },
+  {
+    "id": "dmt-consultation-df57d3b7fa5b20de",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/3cd463a67a89b87959f1ef9e987c50d5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期随访，并避免日晒，以降低复发风险。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "df57d3b7fa5b20de7db94fd3c75a69172c932578c06d0e636a5692a70e51f734"
+    }
+  },
+  {
+    "id": "dmt-consultation-24be607dde1413ee",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_5428759.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者（男性，80岁以上，头颈部发现结节样病变），下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期复诊，并进行皮肤活检以明确诊断，同时加强日常防晒。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "24be607dde1413eecb3fe556a11515b1a59786e12e719e20079de97b083c06f4"
+    }
+  },
+  {
+    "id": "dmt-consultation-829663a8b97b1141",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG20240803095425.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免过度日晒，并使用温和的保湿剂保持皮肤湿润。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "829663a8b97b1141e47fa636e414583df9ce77734aa8e5955c9347c9f37376ce"
+    }
+  },
+  {
+    "id": "dmt-consultation-565270bfd6a971f9",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/72015b5cbc3acebc1441248befaa321a.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者外用激素并定期复查，避免日晒、外用保湿霜，以监测病情变化和防止恶化。"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "565270bfd6a971f983c91ff4cb747e3cf92be29926013c2130664acaba6fae80"
+    }
+  },
+  {
+    "id": "dmt-consultation-c9d129a59f2510e5",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5261.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免局部使用强效糖皮质激素，并定期复诊以监测病情变化。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "c9d129a59f2510e57c6c75883b27b8551d390c7805db0f67a8252f76dc6d177e"
+    }
+  },
+  {
+    "id": "dmt-consultation-d46b4ef568db36e0",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/c524bf65bc13a3ceb9773df615506de5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免日晒，并使用广谱防晒霜，定期复诊观察病情变化。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d46b4ef568db36e018d844477cf112d6407aaacf24cda9af499c57ea98e0c589"
+    }
+  },
+  {
+    "id": "dmt-consultation-876901927a2d17ad",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/6f34fe02be1857c5dce7dac0c82e3cb5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "避免接触已知的过敏原，并在症状发作时使用抗组胺药物缓解。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "876901927a2d17adddfd2cfda31358c64d01c19254d25543cfce574f9e8a0991"
+    }
+  },
+  {
+    "id": "dmt-consultation-ea9f16e81417b29f",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4527.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免与他人共用毛巾和面巾，以防止真菌传染。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "ea9f16e81417b29f223ca2e2b994d23dcd714858638676394409b3c4f1012fc5"
+    }
+  },
+  {
+    "id": "dmt-consultation-825797e72d11b89b",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_0424027.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者定期复诊，密切观察病灶变化，避免过度日晒。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "825797e72d11b89bea5c2d81e4b69d371691d0dd80ec5f113df2b88c4911dcfb"
+    }
+  },
+  {
+    "id": "dmt-consultation-7f9b08960c381004",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_6232976.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议定期随访，观察病灶变化，必要时进行切除。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "7f9b08960c381004445ca4a70a08d79435789ecf7227b05c4968e0f47296720a"
+    }
+  },
+  {
+    "id": "dmt-consultation-7e6f45467cc383eb",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/6b0912ef7bac432a6f0c419b98e53210.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免抓挠以防止继发感染，并尽快复诊。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "7e6f45467cc383eb976acc58525aef3adfba6a867e8accb62be6a3afafb3467d"
+    }
+  },
+  {
+    "id": "dmt-consultation-f2c4c18954fd0962",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "consultation",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/519b5ab6da136dcd86d39233c58f0cdc.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=patient_concern] 针对该患者，下列哪项建议最恰当？"
+      },
+      {
+        "from": "gpt",
+        "value": "建议患者避免日晒，并使用广谱防晒霜（SPF 30以上）进行皮肤保护。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "f2c4c18954fd09627886e79eaaf9efb6ef0c9bb88963568da28e3ff812a50847"
+    }
+  }
+]

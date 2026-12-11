@@ -1,0 +1,81 @@
+DermClin-MT Research-Only Non-Commercial License
+Version 1.0, 2026
+
+Copyright (c) 2026 DermClin-MT Authors. All rights reserved.
+
+1. Grant of permission
+
+Subject to the conditions below, the copyright holders grant you a limited,
+worldwide, revocable, non-exclusive, non-transferable, royalty-free license to
+use, reproduce, and modify the author-created annotation content in the JSON files under data/reviewed_test_subset solely for non-commercial
+scientific research, research reproducibility, and academic evaluation.
+
+You may share copies or research modifications with other eligible
+non-commercial researchers only when this license, the copyright notice, and
+the associated-paper attribution are retained.
+
+2. Non-commercial restriction
+
+Commercial use is prohibited. "Commercial use" includes, without limitation:
+
+- incorporation into or development of a commercial product or paid service;
+- use in a paid clinical workflow or for patient care;
+- training, fine-tuning, validating, or evaluating a model for commercial
+  deployment or commercial procurement;
+- use in a commercial consulting deliverable or contract research performed
+  primarily for commercial advantage; and
+- sale, sublicense, rental, or other monetization of the materials or a
+  derivative work.
+
+Use by or on behalf of a for-profit entity is presumed commercial unless the
+copyright holders give prior written permission. Any commercial use requires a
+separate written license from the copyright holders.
+
+3. Research and clinical limitations
+
+The materials may not be used for autonomous diagnosis, treatment selection,
+patient management, or any other clinical decision. They are research
+resources and are not medical devices.
+
+4. Attribution
+
+Any permitted publication, report, or public research output that uses the
+materials must cite the associated DermClin-MT paper and retain this license
+and copyright notice in redistributed copies.
+
+5. Third-party materials
+
+This license applies only to material created by the DermClin-MT authors and
+actually included in data/reviewed_test_subset. It does not grant rights to any
+third-party dataset, clinical image, source annotation, model weight, logo, or
+other external material. Users must obtain those materials independently and
+comply with their original licenses, terms of use, consent conditions, and
+access restrictions.
+
+6. No endorsement
+
+The names DermClin-MT, the authors, and their institutions may not be used to
+endorse or promote a derived model, dataset, product, or service without prior
+written permission.
+
+7. Termination
+
+This license terminates automatically upon breach of any condition. On
+termination, you must cease use and distribution of the materials and destroy
+all copies in your possession or control, except copies required to be retained
+by law.
+
+8. Disclaimer and limitation of liability
+
+THE MATERIALS ARE PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
+THE COPYRIGHT HOLDERS AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE MATERIALS OR THEIR USE.
+
+9. Contact for additional permissions
+
+For permissions outside this license, including commercial licensing, contact
+the corresponding authors through the contact information in the associated
+paper.
+

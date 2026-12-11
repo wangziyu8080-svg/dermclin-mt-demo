@@ -1,0 +1,502 @@
+[
+  {
+    "id": "dmt-descriptors-32fb01139c9a956d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_20230302_114955_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、白色减色素"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "32fb01139c9a956d6420a4b0f0a8d878b8f2b629e4a4dfd05fcfac4623110334"
+    }
+  },
+  {
+    "id": "dmt-descriptors-35d76a3139d342f1",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "Derm7pt",
+    "image": "case_images/Derm7pt/images/A1l/Aal087.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "色素沉着、斑块、斑片、棕色色素沉着"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "35d76a3139d342f156ad9f6131c11ef903d2a990d11e50841c8ae701ea1e7c81"
+    }
+  },
+  {
+    "id": "dmt-descriptors-ef75aeb6eaaead9c",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/34ca72684487fafccfe617f7294d6938.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑块、棕色"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "ef75aeb6eaaead9c00b0947b01b05fa3b1b3e1d9400e4ddf0b787e9ba9739e5f"
+    }
+  },
+  {
+    "id": "dmt-descriptors-595c169be95d1498",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_9895_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "角化过度性斑块、色素沉着、鳞屑"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "595c169be95d1498a21351981e27ccd25b381980881ebbac2c51177f450c3339"
+    }
+  },
+  {
+    "id": "dmt-descriptors-9863f55c8ad10573",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_3938.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、色素沉着"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "9863f55c8ad10573bda364821198a4aaaa6938efc7feb17b2972a0ff2a51ccd2"
+    }
+  },
+  {
+    "id": "dmt-descriptors-082783ba6ee5d2af",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_0108.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、白色减色素"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "082783ba6ee5d2af182836993be3ecc5f58285486c7e5b272306afcbdcb90aaa"
+    }
+  },
+  {
+    "id": "dmt-descriptors-b2b693a42db4feca",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_7198_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、白色减色素"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "b2b693a42db4fecac26cf313f23b0790ce755dfcc864b37cef96520e28adeda2"
+    }
+  },
+  {
+    "id": "dmt-descriptors-cc830991ef5a4256",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/c4e756a73b81a23c03e4f57e07a93718.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑块、红斑"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "cc830991ef5a425619d51dcfcf3fab71dfeb13f7ba6dec7a6f01210d80461907"
+    }
+  },
+  {
+    "id": "dmt-descriptors-985471354dc2d3a7",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/d05fb27a087443340b2eb25c0d43d5fa.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、棕色"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "985471354dc2d3a775472d4cb10fb9d505ba97a752a5d4adf82cdd5dc2b1ccd4"
+    }
+  },
+  {
+    "id": "dmt-descriptors-eabf5bafc6c5a647",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "Derm7pt",
+    "image": "case_images/Derm7pt/images/NML/Nml050.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "色素沉着、斑块、结节、结节样、棕色色素沉着"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "eabf5bafc6c5a647da4a02f199c6ef7118292713ef971a7c846f1ce2e532153f"
+    }
+  },
+  {
+    "id": "dmt-descriptors-b220695dd8dfdd5d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_3588.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、色素沉着"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "b220695dd8dfdd5d349144816583e66372e1053194842fe14ccd80c147ae9c83"
+    }
+  },
+  {
+    "id": "dmt-descriptors-d4dc6fa466232c92",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_E4573_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "丘疹、水疱"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d4dc6fa466232c92790c4518282adbdc67d29cea8b122c6d8fccf907d953d713"
+    }
+  },
+  {
+    "id": "dmt-descriptors-5289c7619c3707c1",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_2707_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "结节、有蒂"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "5289c7619c3707c17857683056777916fc1a80c13ec52e15af4a762638d55233"
+    }
+  },
+  {
+    "id": "dmt-descriptors-3addbf1c5420d059",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_2958.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "鳞屑、皮肤干燥"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "3addbf1c5420d05985c7ca7e05d1d7d74a9bb9e6b82f7f26ccfb9e0257ac2e6c"
+    }
+  },
+  {
+    "id": "dmt-descriptors-3e417a5a2b5d83ee",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/540756dafb5eba1647dc581773dcccf2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "结节、浸润硬结、棕色"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "3e417a5a2b5d83ee0493b3d392e7d2e03b1dbef47d7e2b963cfe8d52cb726ecd"
+    }
+  },
+  {
+    "id": "dmt-descriptors-e44fc2a7ce39106d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/f44da006e633fd8c2afd2d1616c00c57.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑块、溃疡、萎缩、硬化、棕色、白色"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "e44fc2a7ce39106ddc0866f359f20dcf1d60c53de4d72baed57571a49bf72071"
+    }
+  },
+  {
+    "id": "dmt-descriptors-0c83473d9292ee87",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_20240306_193305_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "结节"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "0c83473d9292ee872d28ff1999f56e50edc04cf58885f9f730cf68b4bc70dd67"
+    }
+  },
+  {
+    "id": "dmt-descriptors-5eb4fb9ae6abb307",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4253.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、白色减色素"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "5eb4fb9ae6abb307a786470e9c59d46fcefce7338862c3e8e9a62bfc5aef5a14"
+    }
+  },
+  {
+    "id": "dmt-descriptors-89608cc2f2ef9627",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5809_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "大疱、红斑、水疱"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "89608cc2f2ef9627c107382ce3d1e2421c9f468feb0ea9ac16554c968c6dd824"
+    }
+  },
+  {
+    "id": "dmt-descriptors-809f6a589d2a247a",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "descriptors",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4814.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请观察图片，从以下临床皮损描述符中**选出所有符合的选项**，只输出对应的名称，用顿号分隔。注意不许解释或输出其他内容。\n\n候选描述符：\n1. 丘疹\n2. 半透明\n3. 囊肿\n4. 圆顶状\n5. 外生性/蕈样增生\n6. 多形性皮肤萎缩\n7. 大疱\n8. 尖锐状\n9. 平顶\n10. 抓痕\n11. 斑块\n12. 斑片\n13. 斑疹\n14. 有蒂\n15. 条纹\n16. 棕色\n17. 棕色色素沉着\n18. 毛发斑片\n19. 毛细血管扩张\n20. 水疱\n21. 水肿\n22. 浸润硬结\n23. 渗出\n24. 溃疡\n25. 灰色\n26. 点状凹甲\n27. 珍珠样\n28. 甲变色\n29. 疣状\n30. 疣状/乳头状\n31. 瘢痕\n32. 白色\n33. 白色减色素\n34. 皮肤干燥\n35. 皲裂\n36. 硬化\n37. 粉刺\n38. 糜烂\n39. 紫癜/瘀点\n40. 紫色\n41. 红斑\n42. 结痂\n43. 结节\n44. 结节样\n45. 脆弱易出血\n46. 脐凹样\n47. 脓疱\n48. 脓肿\n49. 色素沉着\n50. 苔藓样变\n51. 萎缩\n52. 蓝色\n53. 角化过度性斑块\n54. 隧道\n55. 静脉扩张\n56. 风团\n57. 鲑红色\n58. 鳞屑\n59. 黄色\n60. 黑色"
+      },
+      {
+        "from": "gpt",
+        "value": "斑片、色素沉着"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "809f6a589d2a247a54d5ece9bd1261a43a65a523feb1c97ce212c5594dfadee3"
+    }
+  }
+]

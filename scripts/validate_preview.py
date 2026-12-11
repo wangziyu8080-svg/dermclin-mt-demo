@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 import json
+import hashlib
+from collections import Counter
+from pathlib import PurePosixPath
 from pathlib import Path
 
 
@@ -70,13 +73,40 @@ def main() -> int:
             fail(f"record {index} prompt lacks the image token")
         walk(record, f"record[{index}]")
 
-    print("Public preview validation passed")
-    print("- exactly five synthetic schema examples")
-    print("- no clinical or demo image files")
-    print("- no source identifiers, source URLs, or reconstructable paths")
-    print("- no complete annotations, taxonomies, audit artifacts, or model files")
+    manifest = json.loads((ROOT / "data/manifest.json").read_text())
+    all_records = []
+    for task in sorted(VALID_TASKS):
+        relative = f"data/reviewed_test_subset/{task}.json"
+        raw = (ROOT / relative).read_bytes()
+        assert hashlib.sha256(raw).hexdigest() == manifest["files"][relative]["sha256"]
+        rows = json.loads(raw)
+        assert len(rows) == 20
+        assert Counter(r["source"] for r in rows) == manifest["tasks"][task]["source_counts"]
+        assert Counter(r["review"]["status"] for r in rows) == manifest["tasks"][task]["review_status_counts"]
+        for row in rows:
+            assert set(row) <= {"id", "record_type", "task", "split", "source", "image", "conversations", "review", "provenance", "mcq_meta"}
+            assert row["task"] == task and row["split"] == "test"
+            assert row["record_type"] == "physician_reviewed_test_subset"
+            assert row["review"] in ({"status": "approved"}, {"status": "revised"})
+            assert "ddi" not in row["image"].lower()
+            assert not PurePosixPath(row["image"]).is_absolute() and ".." not in PurePosixPath(row["image"]).parts
+            assert [turn["from"] for turn in row["conversations"]] == ["human", "gpt"]
+            assert row["provenance"]["release_version"] == manifest["version"]
+            original = {k: row[k] for k in ("image", "conversations", "review", "mcq_meta") if k in row}
+            canonical = json.dumps(original, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+            assert hashlib.sha256(canonical).hexdigest() == row["provenance"]["original_record_sha256"]
+        all_records.extend(rows)
+    assert len(all_records) == manifest["public_record_count"] == 100
+    assert len({r["id"] for r in all_records}) == 100
+    assert len({r["image"] for r in all_records}) == manifest["distinct_image_references"]
+    for line in (ROOT / "data/SHA256SUMS").read_text().splitlines():
+        digest, relative = line.split(maxsplit=1)
+        assert hashlib.sha256((ROOT / relative).read_bytes()).hexdigest() == digest
+    print("Validation passed: 100 reviewed test records, 20 per task; original-record and file hashes match.")
+    print("Five separate synthetic examples preserved; no image/archive/database files included.")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

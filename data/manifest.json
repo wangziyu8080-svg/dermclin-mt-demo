@@ -1,0 +1,143 @@
+{
+  "version": "reviewed-subset-100-v1-20261211",
+  "date": "2026-12-11",
+  "repository": "https://github.com/wangziyu8080-svg/dermclin-mt-demo",
+  "public_record_count": 100,
+  "records_per_task": 20,
+  "split": "test",
+  "record_unit": "task-specific question-answer record",
+  "image_files_included": false,
+  "full_dataset_reported_counts": {
+    "train": 25118,
+    "test": 6386,
+    "total": 31504
+  },
+  "full_dataset_counts_scope": "Complete curated dataset counts reported in the manuscript; not the number of records downloadable from this repository.",
+  "selection": {
+    "method": "Sort eligible records within each task by SHA-256(seed + newline + task + newline + canonical original record); retain the first 20. Canonical JSON uses sorted keys, UTF-8, and compact separators.",
+    "seed": "DermClin-MT-public-subset-20261211-v1",
+    "eligibility": "Physician review status approved or revised; a recognized source; no DDI source records; unique original record content.",
+    "ranking_independent_of_model_results": true
+  },
+  "tasks": {
+    "descriptors": {
+      "source_file_task_key": "descriptors",
+      "reviewed_pool_records": 961,
+      "source_file_sha256": "1833da62b00a62bc34a2ae14f0d634d5b49f258daf88a444c98544dc58a85151",
+      "eligible_records": 906,
+      "excluded": {
+        "DDI": 55
+      },
+      "public_records": 20,
+      "source_counts": {
+        "DermaCon-IN": 13,
+        "Derm7pt": 2,
+        "SkinCon/Fitzpatrick17k": 5
+      },
+      "review_status_counts": {
+        "approved": 20
+      }
+    },
+    "diagnosis": {
+      "source_file_task_key": "diagnosis",
+      "reviewed_pool_records": 1656,
+      "source_file_sha256": "17a7f37f7bd4035c881760ebd9bc11cad815924c2d559c1dd262b18bf443c7a5",
+      "eligible_records": 1567,
+      "excluded": {
+        "DDI": 89
+      },
+      "public_records": 20,
+      "source_counts": {
+        "SkinCon/Fitzpatrick17k": 6,
+        "DermaCon-IN": 11,
+        "PAD-UFES-20": 2,
+        "Derm7pt": 1
+      },
+      "review_status_counts": {
+        "approved": 18,
+        "revised": 2
+      }
+    },
+    "differential": {
+      "source_file_task_key": "differential",
+      "reviewed_pool_records": 684,
+      "source_file_sha256": "567a324b144ad65a623b798f499f616df6926da29921a447b4505682cfc1c145",
+      "eligible_records": 650,
+      "excluded": {
+        "DDI": 34
+      },
+      "public_records": 20,
+      "source_counts": {
+        "DermaCon-IN": 13,
+        "SkinCon/Fitzpatrick17k": 7
+      },
+      "review_status_counts": {
+        "approved": 13,
+        "revised": 7
+      }
+    },
+    "management": {
+      "source_file_task_key": "management",
+      "reviewed_pool_records": 1126,
+      "source_file_sha256": "c19d170e98cc7099d1135792bfc10516e4d80133abfe9332d85cc30402f24bbb",
+      "eligible_records": 1070,
+      "excluded": {
+        "DDI": 56
+      },
+      "public_records": 20,
+      "source_counts": {
+        "SkinCon/Fitzpatrick17k": 11,
+        "PAD-UFES-20": 2,
+        "Derm7pt": 1,
+        "DermaCon-IN": 6
+      },
+      "review_status_counts": {
+        "approved": 16,
+        "revised": 4
+      }
+    },
+    "consultation": {
+      "source_file_task_key": "patient_concern",
+      "reviewed_pool_records": 1959,
+      "source_file_sha256": "adfb7de558ab065a09161a885f60de354a689c6a667db5d8aad0cbd87986c545",
+      "eligible_records": 1869,
+      "excluded": {
+        "DDI": 90
+      },
+      "public_records": 20,
+      "source_counts": {
+        "SkinCon/Fitzpatrick17k": 7,
+        "PAD-UFES-20": 6,
+        "DermaCon-IN": 6,
+        "Derm7pt": 1
+      },
+      "review_status_counts": {
+        "approved": 19,
+        "revised": 1
+      }
+    }
+  },
+  "files": {
+    "data/reviewed_test_subset/descriptors.json": {
+      "sha256": "7741e71f9f378822a259d5c38f57dee4e5c5991c972313360c722f7f3a89b9ea",
+      "records": 20
+    },
+    "data/reviewed_test_subset/diagnosis.json": {
+      "sha256": "e80818ab58ecc0746ee8a35d8f2409de78160634c6bf0e51a72c34609715bb1f",
+      "records": 20
+    },
+    "data/reviewed_test_subset/differential.json": {
+      "sha256": "154a2f3dc4e986cc2e8b1541a75976c4a5f2c4d1cfe6039ed6a9d76930343724",
+      "records": 20
+    },
+    "data/reviewed_test_subset/management.json": {
+      "sha256": "c1cebe3ea900e3c06d7ba2a73690acf6e2786df3b191dc51363e52f4d15bfdeb",
+      "records": 20
+    },
+    "data/reviewed_test_subset/consultation.json": {
+      "sha256": "4fb254238fd5f08be9f993b8bfab5dd6acde8c217179784d0f54b11f96976474",
+      "records": 20
+    }
+  },
+  "distinct_image_references": 100
+}

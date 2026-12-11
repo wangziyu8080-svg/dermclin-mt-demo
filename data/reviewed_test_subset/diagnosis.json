@@ -1,0 +1,502 @@
+[
+  {
+    "id": "dmt-diagnosis-3ca0837dd9944b12",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/9f3207b72146e9dff36260970e84bbb3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名 Fitzpatrick 5 型患者出现红色和棕色斑块，伴有糜烂。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "鳞状细胞癌（含角化棘皮瘤型）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "3ca0837dd9944b12d0c3d0c3d5d5442af35ebb10f89d231ccbb0555f972b13e9"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-a6168366ce8374f7",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4137.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一位50-59岁女性，面部（头颈部）出现扁平、白色（色素减退）丘疹，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "日光及光敏性皮肤病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "a6168366ce8374f70d5ad63d3cf9c0c505d07ece106ea6dd0f791081a4e54d4f"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-dfc264f8679c411d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4938.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名30-39岁男性，前胸出现色素沉着斑片伴苔藓样变，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "扁平苔藓及相关。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "dfc264f8679c411d2c101d4cc19af26ca5c1926d384e4160562edd3baa11821b"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-6ebd648626bf257a",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_20230116_190116_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名50-59岁男性，上肢出现色素沉着斑块、甲变色及水疱，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "接触性皮炎。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "6ebd648626bf257a439fe296c3d08c33b569ffdf88d06cc9f977528084d86536"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-e4b925c5b726ae71",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_3090673.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名70-79岁的女性患者，在躯干后部出现色素沉着、结节和斑块，伴有毛细血管扩张和硬结。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "基底细胞癌。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "e4b925c5b726ae716027257b32bd4735e9aea6956386a65c334f500d8c5cbbbe"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-0150c505fbdf6e2d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/b2b566ffa2ed2b1ab15f1411dabc8a5e.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名患者出现红色丘疹。根据临床表现，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "结节病与肉芽肿性疾病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "0150c505fbdf6e2d0268f3620ce0748eb719d7ad2161862b94fea920c23e79c1"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-0763ddc222d26694",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "Derm7pt",
+    "image": "case_images/Derm7pt/images/FEL/Fel037.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 男性，下肢出现棕褐色、可触及的斑块，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "色素痣与黑色素细胞痣。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "0763ddc222d26694dce128aea0e378df84d6492c97ddce3a65e65bdd21d071e7"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-114e7920a4a1e668",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_0863561.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名50-59岁患者头部和颈部出现色素沉着、棕色角化过度斑块，伴有结痂、皲裂和苔藓样变。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "良性表皮肿瘤（脂溢性角化、软纤维瘤、表皮囊肿等）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "114e7920a4a1e668c8217aa01a35ec81a2240d0f3ab6cdf5aa90ec78c34bfa84"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-73a83dbf9c5890a2",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_20231230_130408_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名30-39岁男性，下肢出现结节状、角化过度斑块，伴红斑、裂隙、渗出及结痂，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "溃疡与慢性创面。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "73a83dbf9c5890a2db117478274c8db1795a0ec572bf075563c882765c58950a"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-edd5537f97b59288",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_9968_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名30-39岁男性，双手掌出现红斑，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "多汗症。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "edd5537f97b5928864571e7d1d1f7494648b25b808e95943521a4354aa3411eb"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-0ffefd5683304484",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4266.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名Fitzpatrick皮肤分型为5的女性青少年，足背出现色素沉着、扁平斑块，伴鳞屑和糜烂，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "湿疹（含汗疱疹谱）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "0ffefd5683304484aa0a0d708949ecf8bf325de90eb27eefa314934f0690766e"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-8fe2ef39874de682",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/5783548dc2fbcd862ea4c5a9d56604bd.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名患者出现圆形、红色丘疹和斑块，伴有鳞屑。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "营养与代谢性皮肤病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "8fe2ef39874de682588beb727d35820de5de85c132f010bb427a27fe4c3ccb7b"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-e90a5737ad523412",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/03cf3a3ad1af2cc61b194974667cfef6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 患者表现为褐色丘疹伴结痂。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "深部及特殊真菌感染。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "e90a5737ad52341201123cc67ba063d99d0815d3c13f64aed7086c3122452858"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-a167490a65f393ce",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/06652c77db287a49a204b9dd41ce3b99.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名FST 5型的患者出现棕色、结节状、外生性/真菌样病变。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "脂肪瘤与软组织良性肿瘤。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "a167490a65f393ce46937b37e8f51d37f3f90ffc3faae76505196f647bcf770c"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-ead508981b720562",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_20240531_194708.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一名30-39岁男性，头颈部出现可触及的囊性皮损，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "良性表皮肿瘤（脂溢性角化、软纤维瘤、表皮囊肿等）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "ead508981b72056243e2952638a8dba8a410ea80e9ad37cc1ddece99c14ebad3"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-9a527dd7f52d8569",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_0335.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一位50-59岁女性，下肢出现扁平、色素沉着的斑疹，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "接触性皮炎。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "9a527dd7f52d856969469254fece0d66abceef1d0f78aad2c96daadf168d8774"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-a793bd711527aaa9",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/45085cd90eb19ba15f734364c5c29477.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 患者表现为红斑性斑块。最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "体癣"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "a793bd711527aaa9479dfc257e11e52c00b7835f6c7e86d2319070a78ef397e6"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-bc2ec181a6d3a6ad",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG20241220154239.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 30-39岁女性，面部（头颈部）对称性红斑、色素沉着斑块，伴鳞屑与结痂。最可能的诊断是？"
+      },
+      {
+        "from": "gpt",
+        "value": "系统性红斑狼疮皮肤表现。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "bc2ec181a6d3a6ad2cd57366d4a21854de827c8ae44f027407d6454ba29d0dbb"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-0839dd72dcf78d58",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG20241114120612.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 30-39岁男性，下肢出现鳞屑性斑片与斑块，最可能的诊断是？"
+      },
+      {
+        "from": "gpt",
+        "value": "银屑病"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "0839dd72dcf78d5876c91c5fe93bdfa3cc2eb35de33b73f685585bb2c7e7e4a6"
+    }
+  },
+  {
+    "id": "dmt-diagnosis-7f7dee74081ae48d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "diagnosis",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5958_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=diagnosis] 一位50-59岁女性，面部（头颈部）出现红斑、斑块伴鳞屑，最可能的诊断是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "日光及光敏性皮肤病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "7f7dee74081ae48dea629852fa7eb69a44ee55acdb85c1939117c9e1e53c35e4"
+    }
+  }
+]

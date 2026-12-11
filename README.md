@@ -1,71 +1,55 @@
-# DermClin-MT Public Preview
+# DermClin-MT: public annotation subset
 
-This folder is the minimal public companion to the manuscript **DermClin-MT:
-An Auditable Multitask Benchmark for Dermatology MLLMs**.
+This repository provides **100 physician-reviewed test annotations**, with **20 records for each of five tasks**. Release version: `reviewed-subset-100-v1-20261211` (11 December 2026).
 
-It documents the benchmark organization and record schema without publishing
-the complete annotations, task splits, taxonomies, audit traces, source-image
-indices, or any clinical images. It is a paper-facing preview, not the full
-dataset, and cannot reproduce the reported experiments.
+**No original images are distributed here.** The public subset is a small part of the curated DermClin-MT dataset described in the accompanying manuscript, not the full dataset or the complete experiment inputs.
 
-## Manuscript-aligned benchmark summary
+## Public scope
 
-DermClin-MT contains 12,415 unique image identifiers and 34,440 audited
-question-answer records across five tasks:
+| Task | File | Public records |
+|---|---|---:|
+| Lesion description | `data/reviewed_test_subset/descriptors.json` | 20 |
+| Disease diagnosis | `data/reviewed_test_subset/diagnosis.json` | 20 |
+| Differential diagnosis | `data/reviewed_test_subset/differential.json` | 20 |
+| Management advice | `data/reviewed_test_subset/management.json` | 20 |
+| Patient consultation | `data/reviewed_test_subset/consultation.json` | 20 |
+| **Total** | | **100** |
 
-| Public task key | Task in the manuscript | Target form |
-|---|---|---|
-| `descriptors` | Lesion Description / Descriptor Extraction | Terms from a fixed 60-term vocabulary |
-| `diagnosis` | Normalized Diagnosis | One of 68 normalized diagnosis classes |
-| `differential` | Candidate-Conditioned Differential Diagnosis | One disease selected from four candidates drawn from a 65-class space |
-| `management` | Management | Concise management recommendation |
-| `consultation` | Consultation | Patient-oriented explanation and follow-up guidance |
+The full curated dataset reported in the paper contains **25,118 training records and 6,386 test records (31,504 in total)**. These totals are not the number of records downloadable here. The original construction pool contained 34,440 records. This release contains no training annotations and does not enable reproduction of all full-dataset results.
 
-The manuscript reports 27,930 training records and 6,510 held-out test records.
-Same-task train/test image overlap is zero for all five tasks. Cross-task image
-reuse is retained because one case may support different questions.
+Each public record preserves its reviewed question, answer, relative source-image reference, and review status. Differential-diagnosis records also preserve candidate metadata. Both unchanged and revised records have been reviewed by physicians. Reviewer identities and internal audit logs are not included. DDI-derived records are excluded from this subset.
 
-## Contents
+Records were selected deterministically within each task using a fixed SHA-256 ranking, independently of model predictions or scores. The seed, eligibility rules, source distributions, and file checksums are in [data/manifest.json](data/manifest.json). Selection is task-balanced, not source-stratified or representative of the full dataset's disease distribution.
 
-- `examples/schema_examples.json`: five synthetic, image-free schema examples,
-  one per task. They are not benchmark records.
-- `docs/SCHEMA.md`: public record structure and output constraints.
-- `docs/RELEASE_BOUNDARY.md`: explicit inclusion and exclusion boundary.
-- `scripts/validate_preview.py`: validates the preview and blocks image files or
-  reconstructable source fields.
-- `annotation_tool/`: generic, local-only review interface. No annotation
-  database or private data are bundled.
+## Read and validate
 
-## Deliberately not included
+Download or clone the repository, then run with Python 3 (standard library only):
 
-- raw, clinical, patient, or demo images;
-- original image identifiers, source URLs, relative image paths, or bulk source
-  indices;
-- complete train/test annotations and empty validation files;
-- the 60-term list, 68-class mapping, 65-class differential candidate pool, and
-  fine-to-coarse mappings;
-- private annotation databases, construction scripts, prompts, internal
-  reports, reviewer traces, audit logs, intermediate outputs, or model
-  checkpoints.
-
-Raw images must be obtained from the original repositories and used under their
-respective terms. Restricted DDI images and reconstructable records are not
-redistributed.
-
-## Validate
-
-```bash
+```sh
 python3 scripts/validate_preview.py
 ```
 
-## Intended use
+```python
+import json
+from pathlib import Path
+records = json.loads(Path('data/reviewed_test_subset/diagnosis.json').read_text(encoding='utf-8'))
+record = records[0]
+print(record['conversations'][0]['value'])  # reviewed prompt
+print(record['conversations'][1]['value'])  # reviewed answer
+print(record['image'])                     # source reference, not an included file
+```
 
-The preview is intended for research documentation and benchmark inspection.
-It is not a medical device and must not be used for autonomous diagnosis,
-treatment selection, or clinical decision-making.
+The original Chinese text is preserved. Annotation reading requires no images. For image-based research, obtain the relevant images from their original providers under the applicable terms and resolve the relative references against your own local source collection; see [data/README.md](data/README.md) and [source information](docs/SOURCES.md). This repository does not bypass provider access conditions.
 
-## Citation and license
+## Other contents
 
-The paper citation will be added after publication. The documentation, synthetic
-examples, and validation script in this preview are released under Apache-2.0.
-No third-party image or dataset license is sublicensed by this repository.
+- [Schema and fields](docs/SCHEMA.md)
+- [Release boundary](docs/RELEASE_BOUNDARY.md)
+- [Five synthetic schema examples](examples/schema_examples.json): illustrative records, **not part of the 100 reviewed annotations**.
+- [Annotation interface demonstration](annotation_tool/README.md): a separate demonstration, not a complete archived review database.
+
+The subset comes from the test split. Keep it separate from training data when comparing methods on the corresponding test collection. Subset results must be identified as such and must not be presented as full-benchmark results.
+
+## Licenses and attribution
+
+Author-created content in `data/reviewed_test_subset/*.json` is covered by the [DermClin-MT Research-Only Non-Commercial License](data/LICENSE). Existing software, documentation, and synthetic schema examples retain [Apache-2.0](LICENSE). Third-party annotations and source images retain their original terms; neither license grants rights to third-party material. No DOI has been assigned to this subset. When reporting use, cite the accompanying DermClin-MT manuscript, the repository URL, the release version, and the commit used. Research use only; annotations are not clinical advice.

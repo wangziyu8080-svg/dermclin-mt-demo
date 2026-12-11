@@ -1,0 +1,502 @@
+[
+  {
+    "id": "dmt-management-5c78484690fcea3a",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/6c76dd4272bca93a132fbcbd7500877a.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 对于诊断为硬斑样基底细胞癌的患者，最佳的治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "莫氏显微外科手术。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "5c78484690fcea3ab466124367ec89fb7832d75ad3567d184c8c59a0ceb29ab2"
+    }
+  },
+  {
+    "id": "dmt-management-b383a499d1309663",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/98c8c173707c296687a67fade1e0cc5b.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片所示的基底细胞癌，最佳的治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "莫氏显微外科手术。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "b383a499d130966398f56cdaffc7e682e53a0135fb0867be8e7f168f2e938c89"
+    }
+  },
+  {
+    "id": "dmt-management-78fa00752f08d9b2",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/1e105e35045a4c4147faee0e690fb580.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片所示，该神经性皮炎患者的最佳治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "局部使用高效糖皮质激素和止痒剂。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "78fa00752f08d9b223d1ff8089463b58d90a07c8b281c87cfb0201d81bdfd3a9"
+    }
+  },
+  {
+    "id": "dmt-management-15b3474f4e4c3f72",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/3a83d7bfcd30f46d65bee08ec341fc75.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片，患者最可能的诊断是红糠疹。以下哪项是红糠疹的最佳治疗方案？"
+      },
+      {
+        "from": "gpt",
+        "value": "外用类固醇。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "15b3474f4e4c3f7224bea27bf85fbacef7e0b9680eeb1fd404b25a3b3eccb0ec"
+    }
+  },
+  {
+    "id": "dmt-management-abe7dd4ba7f50dce",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/32eaca7cb6a5408f4ad5a090187cdb25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片，对于诊断为实体囊性基底细胞癌的患者，最佳的治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "外科手术切除。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "abe7dd4ba7f50dce815282f081d865053d6ba751fe75b6fc10946948d5f11065"
+    }
+  },
+  {
+    "id": "dmt-management-bed09593fcdbcbe8",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/c08ca660137851a2391b5ca6f16a5bba.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片所示的神经性皮炎（neurodermatitis），最佳的治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "局部皮质类固醇。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "bed09593fcdbcbe875e128243c1819bca32519cc5c3f493531e888fd863838c9"
+    }
+  },
+  {
+    "id": "dmt-management-1eab891d7392b43e",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/bad75166f0e078039c4734296b704e75.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据临床表现，以下哪项是针对本病例的最佳治疗方案？"
+      },
+      {
+        "from": "gpt",
+        "value": "局部皮质类固醇。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "1eab891d7392b43e30924516cef63e39a8a82a45b45561e145a822e7f80ab3a8"
+    }
+  },
+  {
+    "id": "dmt-management-c14881e2370514c8",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/98e6170430b60bc608cec5a4213abf6a.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片所示的湿疹表现，最佳的治疗方案或下一步处理是："
+      },
+      {
+        "from": "gpt",
+        "value": "局部使用皮质类固醇。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "c14881e2370514c81bc682c3369d1449050a1da67fc19e0366eb05c3c6243fe2"
+    }
+  },
+  {
+    "id": "dmt-management-bfa21b3c9c979541",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/17708fafed9b7c660f1c0bf81fd339ca.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片所示，该患者的诊断是玫瑰糠疹。以下哪项是玫瑰糠疹的最佳治疗方案？"
+      },
+      {
+        "from": "gpt",
+        "value": "无需特殊治疗，通常会自行消退。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "bfa21b3c9c97954134f4e7ac5a65936e3566eb81caf13d1d56c3c81c40f89c5c"
+    }
+  },
+  {
+    "id": "dmt-management-a1c943cca3b35f5c",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/f66abdfa40ffd8ce7d3ef93c132282de.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据患者的临床表现，最合适的治疗管理方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "口服类固醇。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "a1c943cca3b35f5c1989eb2e9c6f95e53c937fa7e3822c849ff21e48a64bad10"
+    }
+  },
+  {
+    "id": "dmt-management-7ec3e83c38b8d3ac",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_4409237.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 对于图片中所示的病变，最佳的下一步处理方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "进行诊断性活检。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "7ec3e83c38b8d3ace8981f79cf4e3b9ac13adea0d24d76425fc260fe37cc9108"
+    }
+  },
+  {
+    "id": "dmt-management-835238e8b85f83f2",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "Derm7pt",
+    "image": "case_images/Derm7pt/images/New/newl007.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 该患者诊断为色素斑（lentigo），位于上肢，无危险征象，最合适的处理方案是？"
+      },
+      {
+        "from": "gpt",
+        "value": "无需进一步检查或治疗。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "835238e8b85f83f2a60047bf42ade31a6d43ee6bca0107325db9bd28967f15ec"
+    }
+  },
+  {
+    "id": "dmt-management-d6769c2f8b9d5b22",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_0667.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 针对该面部痤疮聚合症患者的当前管理策略，最恰当的处理方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "口服异维A酸"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d6769c2f8b9d5b220b4bd56ee3727464986d64cd0e9ee88acb5ba241caf83a6b"
+    }
+  },
+  {
+    "id": "dmt-management-e27ac2223bffc35f",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_3977.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据临床表现，一位患有念珠菌性龟头包皮炎的男性患者，其最佳治疗管理方案应是："
+      },
+      {
+        "from": "gpt",
+        "value": "局部外用抗菌药物"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "e27ac2223bffc35f4b79d6bf7bdf56ad984bcbf761e402338d855a9e6d731f3e"
+    }
+  },
+  {
+    "id": "dmt-management-9922401aceee5f46",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "PAD-UFES-20",
+    "image": "case_images/PAD-UFES-20/ISIC-images/ISIC_0363091.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据图片，患者最合适的管理方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "活检。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "9922401aceee5f465bdffd222a36d55a0560097dd37f004a4989e61f3817628e"
+    }
+  },
+  {
+    "id": "dmt-management-275ed498b5ddfad4",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_7622_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据患者的临床表现，最合适的治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "使用局部抗真菌药物治疗。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "275ed498b5ddfad4fa7ef5778da072c5e6aadb0becf60f136818bec613a73734"
+    }
+  },
+  {
+    "id": "dmt-management-689ad7c0cb2c40c4",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5504.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 一名50-59岁的女性患者，Fitzpatrick皮肤类型为FST 5，上肢出现白斑。最合适的下一步治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "外用激素及光疗"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "689ad7c0cb2c40c41aad47869bc82d90645b5aaec660e7bf86ac2f3773218262"
+    }
+  },
+  {
+    "id": "dmt-management-d9688182e77425de",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/fcb0ed3a3f826ffe45b6aa794d9b6299.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据临床表现，患者最合适的治疗管理方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "口服抗组胺药。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d9688182e77425de0adf2a0a07f33b348fb8f9c927befeed94bab1ef8d88e41d"
+    }
+  },
+  {
+    "id": "dmt-management-d4cd05d4b96dfe4d",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5396_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 一名50-59岁女性患者，臀部出现色素沉着斑块和鳞屑。最可能的诊断是股癣。在这种情况下，最佳的治疗方案是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "局部抗真菌药物。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d4cd05d4b96dfe4dca7dfe99d9ff6cf1ca244f5774b34ef1c8682bff75183af8"
+    }
+  },
+  {
+    "id": "dmt-management-3c198b618313f981",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "management",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_2613_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=management] 根据该患者的临床表现和诊断（天疱疮），最合适的下一步管理措施是什么？"
+      },
+      {
+        "from": "gpt",
+        "value": "外用糖皮质激素"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "3c198b618313f981b16b334360d6ac30f77c4e11cd8dff131af22eab7953237b"
+    }
+  }
+]

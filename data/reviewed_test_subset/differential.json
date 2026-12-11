@@ -1,0 +1,722 @@
+[
+  {
+    "id": "dmt-differential-9cd150c9d8549af0",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_7468_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名0-17岁女性患者，头颈部出现斑片状脱发。鉴别诊断时，需要排除以下哪种疾病？\nA. 斑秃\nB. 牵拉性脱发\nC. 休止期脱发\nD. 雄激素性脱发\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "脱发性疾病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "9cd150c9d8549af0524dd37f33e5127b2dfbec45dda6bd26abdf8cc666d8783d"
+    },
+    "mcq_meta": {
+      "correct_text": "斑秃",
+      "correct_letter": "A",
+      "options": {
+        "A": "斑秃",
+        "B": "牵拉性脱发",
+        "C": "休止期脱发",
+        "D": "雄激素性脱发"
+      },
+      "coarse_label": "脱发性疾病"
+    }
+  },
+  {
+    "id": "dmt-differential-a40207de1b5cb142",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_E1753_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名50-59岁的女性患者，上肢出现斑片状白色（色素减退）皮损。在鉴别诊断时，以下哪项是最需要排除的疾病？\nA. 接触性皮炎\nB. 固定药疹\nC. 湿疹\nD. 银屑病\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "药疹与药物反应。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "a40207de1b5cb14271daceda3ad6fa50ed46ffdfe22a5bc0f75a1ebef8e40f66"
+    },
+    "mcq_meta": {
+      "correct_text": "固定药疹",
+      "correct_letter": "B",
+      "options": {
+        "A": "接触性皮炎",
+        "B": "固定药疹",
+        "C": "湿疹",
+        "D": "银屑病"
+      },
+      "coarse_label": "药疹与药物反应"
+    }
+  },
+  {
+    "id": "dmt-differential-8e226a0fb3552519",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/fc5abf4a5f6f46de0210cad562fe9c29.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据提供的图像，以下哪种是该病例最可能的诊断，需要与其他鉴别诊断进行区分？\nA. 湿疹\nB. 硬皮病\nC. 接触性皮炎\nD. 银屑病\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "湿疹"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "8e226a0fb3552519ce764f75fa6898f06dda1cf187a39bb08708702d9e63d2a6"
+    },
+    "mcq_meta": {
+      "correct_text": "湿疹",
+      "correct_letter": "A",
+      "options": {
+        "A": "湿疹",
+        "B": "硬皮病",
+        "C": "接触性皮炎",
+        "D": "银屑病"
+      },
+      "coarse_label": "湿疹（含汗疱疹谱）"
+    }
+  },
+  {
+    "id": "dmt-differential-c5c7d4479e81b13a",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_0058.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名30-39岁男性患者，Fitzpatrick皮肤类型为III型，头部和颈部出现扁平伴有鳞屑的皮损，需要排除的鉴别诊断是以下哪项？\nA. 湿疹\nB. 晒伤\nC. 银屑病\nD. 接触性皮炎\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "烧伤与热损伤。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "c5c7d4479e81b13ae02b8d5084c0213bfa799d82d81697fd43ec20374b5146df"
+    },
+    "mcq_meta": {
+      "correct_text": "晒伤",
+      "correct_letter": "B",
+      "options": {
+        "A": "湿疹",
+        "B": "晒伤",
+        "C": "银屑病",
+        "D": "接触性皮炎"
+      },
+      "coarse_label": "烧伤与热损伤"
+    }
+  },
+  {
+    "id": "dmt-differential-991dfe005a308c30",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_3403.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名50-59岁的男性患者上肢出现色素性触诊性疤痕。除了正确的诊断外，以下哪项是鉴别诊断中需要排除的疾病？\nA. 湿疹\nB. 瘢痕疙瘩\nC. 接触性皮炎\nD. 银屑病\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "银屑病"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "991dfe005a308c30cfaed6e95d359b26da8f0ffe65785cc60172ef337bf7da5f"
+    },
+    "mcq_meta": {
+      "correct_text": "银屑病",
+      "correct_letter": "D",
+      "options": {
+        "A": "湿疹",
+        "B": "瘢痕疙瘩",
+        "C": "接触性皮炎",
+        "D": "银屑病"
+      },
+      "coarse_label": "银屑病"
+    }
+  },
+  {
+    "id": "dmt-differential-fc4455c7b2684ee6",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_7758_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据患者的临床表现，以下哪项是最可能的诊断？\nA. 脂溢性皮炎\nB. 湿疹\nC. 特应性皮炎\nD. 钱币状湿疹\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "特应性皮炎。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "fc4455c7b2684ee6153099b7da1b89537a5b70b59ec4a37b3e16c47c7868c8ab"
+    },
+    "mcq_meta": {
+      "correct_text": "特应性皮炎",
+      "correct_letter": "C",
+      "options": {
+        "A": "脂溢性皮炎",
+        "B": "湿疹",
+        "C": "特应性皮炎",
+        "D": "钱币状湿疹"
+      },
+      "coarse_label": "特应性皮炎"
+    }
+  },
+  {
+    "id": "dmt-differential-6613ba6016ebfcdf",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_8897_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名50-59岁的男性患者，在生殖器部位出现结节和红斑。以下哪项是最可能的诊断？\nA. 特应性皮炎\nB. 荨麻疹\nC. 结节性疥疮\nD. 接触性皮炎\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "疥疮及寄生虫性皮肤病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "6613ba6016ebfcdfd1e559aae3c5b586822b485292c872a3f316cdabd906519f"
+    },
+    "mcq_meta": {
+      "correct_text": "结节性疥疮",
+      "correct_letter": "C",
+      "options": {
+        "A": "特应性皮炎",
+        "B": "荨麻疹",
+        "C": "结节性疥疮",
+        "D": "接触性皮炎"
+      },
+      "coarse_label": "疥疮及寄生虫性皮肤病"
+    }
+  },
+  {
+    "id": "dmt-differential-b8d7591c80efd6c0",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_6580_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 这张图片显示了阴囊部位的红斑。以下哪项是该病例最可能的诊断？\nA. 接触性皮炎\nB. 阴囊皮炎\nC. 银屑病\nD. 体癣\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "湿疹（含汗疱疹谱）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "b8d7591c80efd6c0afdfab44bf0dd3eb74a7e790abc80b613bf70ac8482148a6"
+    },
+    "mcq_meta": {
+      "correct_text": "阴囊皮炎",
+      "correct_letter": "B",
+      "options": {
+        "A": "接触性皮炎",
+        "B": "阴囊皮炎",
+        "C": "银屑病",
+        "D": "体癣"
+      },
+      "coarse_label": "湿疹（含汗疱疹谱）"
+    }
+  },
+  {
+    "id": "dmt-differential-d3ec5f03d8b7765a",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/edea7608ea29d6d22297e2890693b183.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 查看以下图片，鉴别诊断时需要排除以下哪种疾病？\nA. 湿疹\nB. 疥疮\nC. 接触性皮炎\nD. 荨麻疹\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "荨麻疹"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d3ec5f03d8b7765a410e08c7451e1a75a6014e17f3a902c47d41f0908d11ed59"
+    },
+    "mcq_meta": {
+      "correct_text": "荨麻疹",
+      "correct_letter": "D",
+      "options": {
+        "A": "湿疹",
+        "B": "疥疮",
+        "C": "接触性皮炎",
+        "D": "荨麻疹"
+      },
+      "coarse_label": "荨麻疹与血管性水肿"
+    }
+  },
+  {
+    "id": "dmt-differential-d01a95c9edb34499",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_5200.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据图片所示的斑块和水疱以及红斑，主要的鉴别诊断需要排除以下哪种疾病？\nA. 单纯疱疹\nB. 接触性皮炎\nC. 带状疱疹\nD. 湿疹\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "病毒性皮肤病（带状疱疹、疣、传染性软疣、病毒疹等）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "d01a95c9edb3449946e6cd376b34a7efc4dbb1bc94aa4839af667fbd6b9667e0"
+    },
+    "mcq_meta": {
+      "correct_text": "带状疱疹",
+      "correct_letter": "C",
+      "options": {
+        "A": "单纯疱疹",
+        "B": "接触性皮炎",
+        "C": "带状疱疹",
+        "D": "湿疹"
+      },
+      "coarse_label": "病毒性皮肤病（带状疱疹、疣、传染性软疣、病毒疹等）"
+    }
+  },
+  {
+    "id": "dmt-differential-b6c11ebf6f556fe4",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_2273.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名30-39岁男性患者，上肢出现色素沉着、红斑、鳞屑的扁平斑块。在鉴别诊断时，以下哪项是最可能的诊断？\nA. 接触性皮炎\nB. 汗疱性湿疹\nC. 特应性皮炎\nD. 银屑病\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "湿疹（含汗疱疹谱）。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "b6c11ebf6f556fe450d62e1ad789e7580ab78a1aad41813126e8f00e351a6b77"
+    },
+    "mcq_meta": {
+      "correct_text": "汗疱性湿疹",
+      "correct_letter": "B",
+      "options": {
+        "A": "接触性皮炎",
+        "B": "汗疱性湿疹",
+        "C": "特应性皮炎",
+        "D": "银屑病"
+      },
+      "coarse_label": "湿疹（含汗疱疹谱）"
+    }
+  },
+  {
+    "id": "dmt-differential-20dbfe8e6fe6b51b",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/ab13241e5cc0faffe34d234e8d1d9970.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 这张图片显示了红斑和棕色斑块。以下哪项是最可能的诊断？\nA. 红斑狼疮\nB. 银屑病\nC. 特应性皮炎\nD. 接触性皮炎\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "系统性红斑狼疮皮肤表现。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "20dbfe8e6fe6b51bbded6685cf4f678f88da473da7e475409e9f13c3051e6cf3"
+    },
+    "mcq_meta": {
+      "correct_text": "红斑狼疮",
+      "correct_letter": "A",
+      "options": {
+        "A": "红斑狼疮",
+        "B": "银屑病",
+        "C": "特应性皮炎",
+        "D": "接触性皮炎"
+      },
+      "coarse_label": "系统性红斑狼疮皮肤表现"
+    }
+  },
+  {
+    "id": "dmt-differential-ce68f9bf3132e019",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG20241115171508.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名30-39岁的女性患者，上肢出现红斑和水疱。下列哪项是本病例最可能的诊断，同时需要与提供的鉴别诊断进行区分？\nA. 特应性皮炎\nB. 接触性皮炎\nC. 湿疹\nD. 脂溢性皮炎\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "接触性皮炎。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "ce68f9bf3132e01999dc9d7ef8a4b787e0a1501d5518edd66dd327670f9c2db1"
+    },
+    "mcq_meta": {
+      "correct_text": "接触性皮炎",
+      "correct_letter": "B",
+      "options": {
+        "A": "特应性皮炎",
+        "B": "接触性皮炎",
+        "C": "湿疹",
+        "D": "脂溢性皮炎"
+      },
+      "coarse_label": "接触性皮炎"
+    }
+  },
+  {
+    "id": "dmt-differential-acfb0e1b2c8ec627",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_1/IMG_20230626_150920_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名30-39岁男性患者，生殖器部位出现扁平丘疹、水疱和结痂。在鉴别诊断中，最需要排除的疾病是什么？\nA. 荨麻疹\nB. 接触性皮炎\nC. 疥疮\nD. 湿疹\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "疥疮及寄生虫性皮肤病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "acfb0e1b2c8ec62777c46d7f3530a7b4700ce2115c3e644538b90cff4ed97454"
+    },
+    "mcq_meta": {
+      "correct_text": "疥疮",
+      "correct_letter": "C",
+      "options": {
+        "A": "荨麻疹",
+        "B": "接触性皮炎",
+        "C": "疥疮",
+        "D": "湿疹"
+      },
+      "coarse_label": "疥疮及寄生虫性皮肤病"
+    }
+  },
+  {
+    "id": "dmt-differential-6482f2632234c0bc",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_4794.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据图片所示的脱发情况，以下哪项是最可能的鉴别诊断？\nA. 斑秃\nB. 雄激素性脱发\nC. 拔毛癖\nD. 头癣\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "脱发性疾病。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "6482f2632234c0bc03e680e98ff369516079d87adb9948600e3fc4558493450d"
+    },
+    "mcq_meta": {
+      "correct_text": "斑秃",
+      "correct_letter": "A",
+      "options": {
+        "A": "斑秃",
+        "B": "雄激素性脱发",
+        "C": "拔毛癖",
+        "D": "头癣"
+      },
+      "coarse_label": "脱发性疾病"
+    }
+  },
+  {
+    "id": "dmt-differential-809b95417504e651",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/4c42677b527ed38de7947242a02cfe77.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据临床表现，一位Fitzpatrick IV型皮肤的患者出现斑块和紫色鳞屑，以下哪种疾病最需要鉴别诊断？\nA. 达里埃病\nB. 接触性皮炎\nC. 玫瑰糠疹\nD. 湿疹\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "毛周角化与毛发苔藓。"
+      }
+    ],
+    "review": {
+      "status": "approved"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "809b95417504e651f22c28e921a1513853d598f65623691d309bf3bf008f249f"
+    },
+    "mcq_meta": {
+      "correct_text": "达里埃病",
+      "correct_letter": "A",
+      "options": {
+        "A": "达里埃病",
+        "B": "接触性皮炎",
+        "C": "玫瑰糠疹",
+        "D": "湿疹"
+      },
+      "coarse_label": "毛周角化与毛发苔藓"
+    }
+  },
+  {
+    "id": "dmt-differential-05c6e64c16220d25",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/dace9bdc930a19b89e9ba6891526e7af.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 鉴于图像中可见的丘疹和红斑，以下哪种疾病最不可能作为光化性汗孔角化病的鉴别诊断？\nA. 光化性汗孔角化病\nB. 鲍温病\nC. 老年性角化病\nD. 盘状红斑狼疮\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "盘状红斑狼疮"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "05c6e64c16220d2533db36cb6d8d8ba9f4dd456865cd922346bb53737c99f1a1"
+    },
+    "mcq_meta": {
+      "correct_text": "盘状红斑狼疮",
+      "correct_letter": "D",
+      "options": {
+        "A": "光化性汗孔角化病",
+        "B": "鲍温病",
+        "C": "老年性角化病",
+        "D": "盘状红斑狼疮"
+      },
+      "coarse_label": "盘状红斑狼疮"
+    }
+  },
+  {
+    "id": "dmt-differential-713baab2c90ed6b6",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/2d98cae7dc477c64acc9a01421821664.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据临床表现，以下哪种疾病最需要与银屑病进行鉴别？\nA. 银屑病\nB. 湿疹\nC. 玫瑰糠疹\nD. 脂溢性皮炎\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "湿疹"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "713baab2c90ed6b6d59eb4eae791dd71cd689f8e1d658d385170de23dc3189b4"
+    },
+    "mcq_meta": {
+      "correct_text": "湿疹",
+      "correct_letter": "B",
+      "options": {
+        "A": "银屑病",
+        "B": "湿疹",
+        "C": "玫瑰糠疹",
+        "D": "脂溢性皮炎"
+      },
+      "coarse_label": "湿疹（含汗疱疹谱）"
+    }
+  },
+  {
+    "id": "dmt-differential-f79f4828aeb5fa01",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "DermaCon-IN",
+    "image": "case_images/DermaCon-IN/DATASET/DATASET_0/IMG_0846.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 一名50-59岁的男性患者，在生殖器部位出现可触及的斑块伴有鳞屑。除了股癣，以下哪项是需要鉴别的诊断？\nA. 接触性皮炎\nB. 念珠菌性间擦疹\nC. 股癣\nD. 湿疹\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "念珠菌性间擦疹"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "f79f4828aeb5fa01d70b3ed966d02cdb3f4156a7355585c6dd21f810c33787df"
+    },
+    "mcq_meta": {
+      "correct_text": "念珠菌性间擦疹",
+      "correct_letter": "B",
+      "options": {
+        "A": "接触性皮炎",
+        "B": "念珠菌性间擦疹",
+        "C": "股癣",
+        "D": "湿疹"
+      },
+      "coarse_label": "浅部真菌感染（含甲真菌、体股手足面花斑等）"
+    }
+  },
+  {
+    "id": "dmt-differential-18d4148e25617391",
+    "record_type": "physician_reviewed_test_subset",
+    "task": "differential",
+    "split": "test",
+    "source": "SkinCon/Fitzpatrick17k",
+    "image": "case_images/SKIN Concepts Dataset/Fitzpatrick17k images/7181c387f2ecfb7382e0fc5a84ef3d78.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n[task=differential] 根据所提供的图像，鉴别诊断中需要考虑的疾病是？\nA. 结节性硬化症\nB. 无\nC. 无\nD. 无\n请给出最可能的诊断名称。"
+      },
+      {
+        "from": "gpt",
+        "value": "结节性硬化症"
+      }
+    ],
+    "review": {
+      "status": "revised"
+    },
+    "provenance": {
+      "release_version": "reviewed-subset-100-v1-20261211",
+      "original_record_sha256": "18d4148e25617391bd881111e3cae136c1eccb42f36def330f645f686931e948"
+    },
+    "mcq_meta": {
+      "correct_text": "结节性硬化症",
+      "correct_letter": "A",
+      "options": {
+        "A": "结节性硬化症",
+        "B": "无",
+        "C": "无",
+        "D": "无"
+      },
+      "coarse_label": "其他长尾或未单列诊断"
+    }
+  }
+]
