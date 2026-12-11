@@ -1,9 +1,11 @@
 # DermClin-MT annotation tool
 
 This is the generic, image-optional review interface used for the five-task
-DermClin-MT workflow. The repository includes the tool code only. It does not
-include annotations, images, taxonomies, source indices, review records, or an
-annotation database.
+DermClin-MT workflow. This tool directory does not include a complete annotation database. The
+repository's [public data subset](../data/README.md) contains 100 physician-reviewed
+test annotations, 20 per task, including source-image references and review
+outcomes. No original images are distributed. The tool code and the public
+annotation subset have separate scopes; see the [repository overview](../README.md).
 
 The server uses only the Python 3 standard library and binds to `127.0.0.1` by
 default. Review decisions are stored locally in a newly created SQLite file.
